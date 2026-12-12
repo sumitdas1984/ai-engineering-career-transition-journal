@@ -31,7 +31,7 @@ career-transitions/
 Examples:
 - `2025-bosch-transition`
 - `2026-xxx-transition`
-- `2028-next-transition`
+- `yyyy-next-transition`
 
 ## Privacy reminder
 
