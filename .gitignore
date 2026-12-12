@@ -1,0 +1,16 @@
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+*.tmp
+
+# Sensitive local files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
