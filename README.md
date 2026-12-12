@@ -14,9 +14,7 @@ career-transitions/
 │       ├── company-research.md
 │       ├── interview-preparation.md
 │       ├── technical-discussions.md
-│       ├── assignments/
-│       ├── interview-feedback.md
-│       └── offer-details.md
+│       └── assignments/
 ```
 
 ## How to use
@@ -32,7 +30,7 @@ career-transitions/
 
 Examples:
 - `2025-bosch-transition`
-- `2026-eli-lilly-transition`
+- `2026-xxx-transition`
 - `2028-next-transition`
 
 ## Privacy reminder
